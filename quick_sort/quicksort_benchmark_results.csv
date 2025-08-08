@@ -1,0 +1,4 @@
+Array Size,Randomized QuickSort (s),Deterministic QuickSort (s),Deterministic Pivot
+10000,0.02415,0.0225,last
+50000,0.12428,0.10544,last
+100000,0.26599,0.23771,last
